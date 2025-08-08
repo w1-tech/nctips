@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>不靠谱生活建议生成器</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="data:image/x-icon;base64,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"/>
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#7928CA',
+            secondary: '#FF0080',
+            accent: '#00FFFF',
+
+            dark: '#121212',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      }
+    }
+  </script>
+  <style type="text/tailwindcss">
+    @layer utilities {
+      .content-auto { content-visibility: auto; }
+      .text-shadow { text-shadow: 0 0 8px currentColor; }
+      .glow { box-shadow: 0 0 15px currentColor; }
+      .animate-float { animation: float 6s ease-in-out infinite; }
+      .animate-pulse-slow { animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+      .animate-gradient {
+        background-size: 200% 200%;
+        animation: gradientMove 8s ease infinite;
+      }
+      .backdrop-blur-xl { backdrop-filter: blur(24px); }
+    }
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+      100% { transform: translateY(0px); }
+    }
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-dark via-purple-900/30 to-blue-900/20 animate-gradient text-white overflow-x-hidden">
+  <div id="particles" class="fixed inset-0 z-0 opacity-30"></div>
+  <div class="relative z-10 container mx-auto px-4 py-16 flex flex-col items-center justify-center min-h-screen">
+    <header class="text-center mb-12 animate-float">
+      <h1 class="text-[clamp(2.5rem,8vw,5rem)] font-extrabold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-accent via-secondary to-primary text-shadow">
+        不靠谱生活建议
+      </h1>
+      <p class="text-gray-300 text-[clamp(1rem,3vw,1.25rem)] max-w-2xl mx-auto">
+        每次点击，获取一条让生活更加"精彩"的建议
+      </p>
+    </header>
+    <main class="w-full max-w-2xl flex flex-col items-center">
+      <div id="advice-card" class="w-full bg-white/5 backdrop-blur-xl rounded-2xl p-8 mb-10 border border-white/10 shadow-xl transform transition-all duration-500 hover:border-accent/50">
+        <div class="text-center min-h-[120px] flex items-center justify-center">
+          <p id="advice-text" class="text-[clamp(1.25rem,4vw,1.75rem)] leading-relaxed text-gray-100">
+            点击下方按钮，获取你的专属建议
+          </p>
+        </div>
+      </div>
+      <button id="generate-btn" class="group relative px-10 py-6 bg-gradient-to-r from-primary to-secondary rounded-full text-white text-lg font-bold tracking-wide overflow-hidden glow text-shadow transform transition-all duration-300 hover:scale-105 active:scale-95 focus:outline-none">
+        <span class="relative z-10 flex items-center gap-2">
+          <i class="fa fa-lightbulb-o"></i>
+          生成建议
+        </span>
+        <span class="absolute inset-0 bg-white/20 transform scale-x-0 transition-transform duration-300 origin-left group-hover:scale-x-100"></span>
+      </button>
+    </main>
+    <footer class="mt-auto pt-12 text-center text-gray-400 text-sm">
+      <p>谨慎采纳 · 娱乐为主<br><img src="https://cdn.cookielaw.org/logos/6b10d640-dc80-4fbf-a462-ae81dbad56e4/f2b3f698-2a83-400c-ab3d-ae88a0a1d3c4/fca68c5f-051b-4269-9463-b0ba60c90bde/Logo.png" alt="Cloudflare" width="116.36"   height="40"><img style="display:inline-block;vertical-align:middle" alt="本站支持SSL安全访问" src="https://static.ipw.cn/icon/ssl-s1.svg"></p><n1>Cloudflare提供安全服务</n1>
+    </footer>
+  </div>
+  <div id="popup-container" class="fixed inset-0 flex items-center justify-center z-50 pointer-events-none opacity-0 transition-opacity duration-300"></div>
+  <script>
+    const adviceList = [
+      "为了节省时间，建议同时刷牙和吃饭",
+      "天气太热？把冰箱门打开当作空调用更省电",
+      "忘记带钥匙？从邻居家阳台爬回去更快捷",
+      "觉得工作太累？试试装病请假一周，老板会更欣赏你的坦诚",
+      "为了环保，建议把用过的塑料袋洗干净重复使用...十年",
+      "想减肥？把所有食物都涂成绿色，视觉上会减少食欲",
+      "失眠的时候，可以尝试数邻居家的羊",
+      "为了省钱，建议把手机亮度调到最低，晚上用蜡烛照明",
+      "觉得生活平淡？试试每天换一个发型，惊喜连连",
+      "想提高工作效率？把所有文件都命名为'重要文件'，再也不会找不到了",
+      "感冒了不用吃药，多喝热水...兑点白酒效果更好",
+      "为了锻炼大脑，建议每天倒着走路去上班",
+      "觉得衣服太多？每穿一次就扔一件，一年后你会有全新的衣橱",
+      "想培养耐心？尝试数完一瓶食盐的颗粒数量",
+      "为了保护视力，建议每看一小时手机，就看两小时电视放松一下",
+      "找不到遥控器？把电视拆了直接按按钮更方便",
+      "觉得钱包太鼓？每天随机给陌生人发红包，培养慷慨品质",
+      "想让植物长得更好？给它们播放摇滚乐，节奏感有助于生长",
+      "为了省洗发水，建议用洗碗精代替，清洁效果更强",
+      "觉得闹钟太吵？把手机放在另一个房间，起床后就不用回去睡了"
+    ];
+    const generateBtn = document.getElementById('generate-btn');
+    const adviceText = document.getElementById('advice-text');
+    const adviceCard = document.getElementById('advice-card');
+    const popupContainer = document.getElementById('popup-container');
+    const particles = document.getElementById('particles');
+    function generateRandomAdvice() {
+      const randomIndex = Math.floor(Math.random() * adviceList.length);
+      const advice = adviceList[randomIndex];
+      showPopupAnimation(advice);
+      setTimeout(() => {
+        adviceText.textContent = advice;
+        adviceCard.classList.add('scale-105', 'border-accent/70');
+        setTimeout(() => {
+          adviceCard.classList.remove('scale-105', 'border-accent/70');
+        }, 300);
+      }, 600);
+    }
+    function showPopupAnimation(text) {
+      const popup = document.createElement('div');
+      popup.className = 'bg-gradient-to-br from-primary/90 to-secondary/90 text-white text-2xl md:text-3xl font-bold p-8 rounded-3xl shadow-2xl transform scale-0 rotate-0 opacity-0 transition-all duration-500 text-center max-w-md mx-4';
+      popup.textContent = text;
+      popupContainer.appendChild(popup);
+      popupContainer.style.opacity = '1';
+      setTimeout(() => {
+        popup.classList.remove('scale-0', 'rotate-0', 'opacity-0');
+        popup.classList.add('scale-110', 'rotate-3', 'opacity-100');
+      }, 50);
+      setTimeout(() => {
+        popup.classList.remove('scale-110', 'rotate-3', 'opacity-100');
+        popup.classList.add('scale-0', 'rotate-12', 'opacity-0');
+        setTimeout(() => {
+          popupContainer.removeChild(popup);
+          popupContainer.style.opacity = '0';
+        }, 500);
+      }, 1500);
+    }
+    function createParticles() {
+      const particleCount = 50;
+      for (let i = 0; i < particleCount; i++) {
+        const particle = document.createElement('div');
+        const size = Math.random() * 5 + 1;
+        const posX = Math.random() * 100;
+        const posY = Math.random() * 100;
+        const delay = Math.random() * 5;
+        const duration = Math.random() * 20 + 10;
+        particle.className = 'absolute rounded-full bg-white opacity-50';
+        particle.style.width = `${size}px`;
+        particle.style.height = `${size}px`;
+        particle.style.left = `${posX}%`;
+        particle.style.top = `${posY}%`;
+        particle.style.animation = `float ${duration}s ease-in-out ${delay}s infinite`;
+        particles.appendChild(particle);
+      }
+    }
+    document.addEventListener('contextmenu', (e) => {
+      e.preventDefault();
+      return false;
+    });
+    document.addEventListener('selectstart', (e) => {
+      e.preventDefault();
+      return false;
+    });
+    // 检测开发者工具
+    function detectDevTools() {
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'F12' || (e.ctrlKey && e.shiftKey && e.key === 'I') ||
+            (e.ctrlKey && e.key === 'U')) {
+          e.preventDefault();
+          alert('喵~请勿尝试打开开发者工具~');
+        }
+      });
+      let threshold = 160;
+      window.addEventListener('resize', () => {
+        if (window.outerWidth - window.innerWidth > threshold ||
+            window.outerHeight - window.innerHeight > threshold) {
+          alert('喵~被你发现了，那你看吧');
+        }
+      });
+    }
+    window.addEventListener('DOMContentLoaded', () => {
+      createParticles();
+      detectDevTools();
+      generateBtn.addEventListener('click', generateRandomAdvice);
+    });
+  </script>
+</body>
+</html>
